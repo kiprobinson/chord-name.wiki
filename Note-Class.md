@@ -22,7 +22,7 @@ console.log(cSharp.toString()); // C#
 console.log(dFlat.toString());  // C#
 ```
 
-## Printing Notes
+# Printing Notes
 
 You can print a note (convert it to a string) using `.toString()` or `.getName(options)`:
 
@@ -37,7 +37,7 @@ console.log(new Note('C#').getName({unicodeAccidentals: true})); // C♯
 console.log(new Note('Db').getName({useFlats: true, unicodeAccidentals: true})); // D♭
 ```
 
-## Other Methods
+# Other Methods
 
 ```
 // getId() - how many half steps above C this note is
