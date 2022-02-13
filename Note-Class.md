@@ -22,7 +22,7 @@ console.log(cSharp.toString()); // C#
 console.log(dFlat.toString());  // C#
 ```
 
-# Printing Notes
+# Get Note Name
 
 You can print a note (convert it to a string) using `.toString()`, but this will always use the default options: or `.getName(options)`:
 
