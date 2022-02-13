@@ -24,12 +24,16 @@ console.log(dFlat.toString());  // C#
 
 # Printing Notes
 
-You can print a note (convert it to a string) using `.toString()` or `.getName(options)`:
+You can print a note (convert it to a string) using `.toString()`, but this will always use the default options: or `.getName(options)`:
 
 ```
 console.log(new Note('C#').toString()); // C#
 console.log(new Note('Db').toString()); // C#
+```
 
+For more control, you can use `.getName(options)`. The [options object](./Chord-Name-Options) accepts many parameters, but the only ones that matter in naming an individual note are `useFlats` and `unicodeAccidentals`:
+
+```
 console.log(new Note('C#').getName({useFlats: true})); // Db
 console.log(new Note('Db').getName({useFlats: true})); // Db
 
