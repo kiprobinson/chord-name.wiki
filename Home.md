@@ -147,5 +147,9 @@ OUTPUT:
     "verbose": [ .... ]
   }
 ]
-
 ```
+
+# Further Details
+See the following pages:
+
+* [Note Class]
