@@ -11,7 +11,7 @@ Allowed values:
 
 # `majorSymbol`
 
-Determines the symbol used to represent a major chord, for example `Cmaj` vs `CM`. This also affects other chords, for example `Cmaj7` vs `CM7`. Note that this interacts with the `[omitMajor](#omitmajor)` option.
+Determines the symbol used to represent a major chord, for example `Cmaj` vs `CM`. This also affects other chords, for example `Cmaj7` vs `CM7`. Note that this interacts with the [`omitMajor`](#omitmajor) option.
 
 Allowed values:
 
@@ -49,7 +49,7 @@ If `true`, a minor chord is represented by a lower-case letter for the root note
 
 Allowed values:
 
-* `false` (_default_): A minor chord will always utilize the minor symbol (as specified in `[minorSymbol](#minorSymbol)` option).
+* `false` (_default_): A minor chord will always utilize the minor symbol (as specified in [`minorSymbol`](#minorSymbol) option).
 * `true`: A minor chord will be represented by a lower-case root note name.
 
 # `augSymbol`
