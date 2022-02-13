@@ -2,7 +2,7 @@ There are many different chord naming conventions, and the `ChordNameOptions` cl
 
 # `useFlats`
 
-This option controls whether a note with an accidental will favor the use of a flat symbol rather or sharp symbol. For example, "`F#`" vs "`Gb`".
+This option controls whether a note with an accidental will favor the use of a flat symbol rather or sharp symbol. For example, `F#` vs `Gb`.
 
 Allowed values:
 
@@ -11,7 +11,7 @@ Allowed values:
 
 # `majorSymbol`
 
-Determines the symbol used to represent a major chord, for example "`Cmaj`" vs "`CM`". This also affects other chords, for example "`Cmaj7`" vs "`CM7`". Note that this interacts with the `[omitMajor](#omitmajor)` option.
+Determines the symbol used to represent a major chord, for example `Cmaj` vs `CM`. This also affects other chords, for example `Cmaj7` vs `CM7`. Note that this interacts with the `[omitMajor](#omitmajor)` option.
 
 Allowed values:
 
@@ -22,9 +22,9 @@ Allowed values:
 
 Whether to omit the major symbol, when possible.
 
-For example, if `true` a C Major chord is just "`C`", but if false it is "`Cmaj`".
+For example, if `true` a C Major chord is just `C`, but if false it is `Cmaj`.
 
-For some chords, the major symbol cannot be omitted (for example, "`Cmaj7`").
+For some chords, the major symbol cannot be omitted (for example, `Cmaj7`).
 
 Allowed values:
 
@@ -33,7 +33,7 @@ Allowed values:
 
 # `minorSymbol`
 
-Determines the symbol used to represent a minor chord, for example "`Cmin`" vs "`Cm`" vs "`C-`". This also affects other chords, for example "`Cmin7`" vs "`Cm7`" vs "`C-7`". Note that this interacts with the `[omitMinor](#omitminor)` option.
+Determines the symbol used to represent a minor chord, for example `Cmin` vs `Cm` vs `C-`. This also affects other chords, for example `Cmin7` vs `Cm7` vs `C-7`. Note that this interacts with the `[omitMinor](#omitminor)` option.
 
 Allowed values:
 
@@ -45,7 +45,7 @@ Allowed values:
   
 Whether to omit minor chord symbol when possible.
 
-If `true`, a minor chord is represented by a lower-case letter for the root note, for example "`Cm`" vs "`c`".
+If `true`, a minor chord is represented by a lower-case letter for the root note, for example `Cm` vs `c`.
 
 Allowed values:
 
@@ -65,7 +65,7 @@ Allowed values:
 
 Symbol to use for diminished chord.
 
-**Note:** a value of "`o`" (lower-case letter O) will be changed to unicode degree symbol "`ᵒ`" (`\u1D52`).
+**Note:** a value of `o` (lower-case letter O) will be changed to unicode degree symbol `ᵒ` (`\u1D52`).
 
 Allowed values:
 
