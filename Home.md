@@ -150,6 +150,9 @@ OUTPUT:
 ```
 
 # Further Details
-See the following pages:
 
-* [Note Class](./Note-Class)
+This package provides the following classes, which are further documented in the following pages:
+
+* [Note](./Note-Class): A single note, without any octave information. For example, "C".
+* [Pitch](./Pitch-Class): A note along with an octave. For example, "C0".
+* [Chord](./Chord-Class): A collection of Notes. For example, "C E G".
