@@ -152,4 +152,4 @@ OUTPUT:
 # Further Details
 See the following pages:
 
-* [Note Class]
+* [Note Class](./Note-Class)
