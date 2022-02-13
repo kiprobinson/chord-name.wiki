@@ -93,11 +93,11 @@ Allowed values:
 
 # `useHtml`
 
-Allows certain chord names to contain HTML. This only applies to 6/9 or 2/4 chords.
+Allows certain chord names to contain HTML. This only applies to 6/9 6/11 and 2/4 chords, where HTML formatting would have the two number to be stacked on top of each other. If true, styling for the `subsub` CSS class must be provided.
 
 Allowed values:
 
-* `false` (_default_): HTML output will not be used in chord names. 6/9, 6/11 and 2/4 chords will print as plain text.
+* `false` (_default_): HTML output will not be used in chord names. 6/9 6/11 and 2/4 chords will print as plain text.
 * `true`: HTML output will be provided for certain chords:
   * 6/9 chord: `<span class="supsub"><span>6</span><span>9</span></span>`
   * 6/11 chord: `<span class="supsub"><span>6</span><span>11</span></span>`
