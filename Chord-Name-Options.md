@@ -33,7 +33,7 @@ Allowed values:
 
 # `minorSymbol`
 
-Determines the symbol used to represent a minor chord, for example `Cmin` vs `Cm` vs `C-`. This also affects other chords, for example `Cmin7` vs `Cm7` vs `C-7`. Note that this interacts with the `[omitMinor](#omitminor)` option.
+Determines the symbol used to represent a minor chord, for example `Cmin` vs `Cm` vs `C-`. This also affects other chords, for example `Cmin7` vs `Cm7` vs `C-7`. Note that this interacts with the [`omitMinor`](#omitminor) option.
 
 Allowed values:
 
