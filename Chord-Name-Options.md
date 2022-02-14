@@ -65,13 +65,14 @@ Allowed values:
 
 Symbol to use for diminished chord.
 
-**Note:** a value of `o` (lower-case letter O) will be changed to unicode degree symbol `ᵒ` (`\u1D52`).
+**Note:** special value of `unicode` will be changed to unicode degree symbol `ᵒ` (`\u1D52`).
 
 Allowed values:
 
 * `"dim"` (_default)
 * `"o"`
 * `"ᵒ"` (equivalent to `"\u1D52"`)
+* `"unicode"` (same as above, provided for convenience)
 
 # `unicodeAccidentals`
 
@@ -79,8 +80,8 @@ Whether to use unicode symbols for accidentals.
 
 Allowed values:
 
-* `false` (_default_): sharp is represented by `#`, flat by `b`.
-* `true`: sharp is represented by `♯` (`\u266F`), flat by `♭` (`\d266D`).
+* `true` (_default_): sharp is represented by `♯` (`\u266F`), flat by `♭` (`\d266D`).
+* `false`: sharp is represented by `#`, flat by `b`.
 
 # `unicodeHalfDiminished`
 
