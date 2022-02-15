@@ -1,10 +1,12 @@
+# Overview
+
 The main purpose of this library is to produce the name of a chord, given the notes in it.
 
-# Methodology
+## Methodology
 
 Beyond well-defined chords like majors/minors/sevenths, there can be surprising variation in what a chord is called. What I've written reflects my best understanding of chord names, but I'm [always open to feedback](https://github.com/kiprobinson/chord-name/issues).
 
-## Two-note chords
+### Two-note chords
 
 I need to make a special mention of two-note chords. In the traditional definition of "chord", at least three notes are required to define a chord. But that completely ignores the ubiquitous power chord! Rather than throw an error, my algorithm will return the following names for two-note chords:
 
@@ -19,8 +21,6 @@ I need to make a special mention of two-note chords. In the traditional definiti
 | _All other combinations_ | <root>~<other-note> | C + A = C~A      |
 
 I'm really not happy with that "All other combinations" row, but it's the best I could come up with. I'm [certainly open to feedback](https://github.com/kiprobinson/chord-name/issues) if you have a better idea!
-
-# Overview
 
 ## Name of chord with known root note
 
