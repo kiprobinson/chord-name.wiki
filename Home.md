@@ -22,7 +22,7 @@ I need to make a special mention of two-note chords. In the traditional definiti
 
 I'm really not happy with that "All other combinations" row, but it's the best I could come up with. I'm [certainly open to feedback](https://github.com/kiprobinson/chord-name/issues) if you have a better idea!
 
-## Name of chord with known root note
+## Example - Get name of chord with known root note
 
 The `.getName(rootNote)` method on a chord gives the name of a chord. Since the root note is provided, there is only one possible name.
 
@@ -60,7 +60,7 @@ OUTPUT:
 }
 ```
 
-## Name of chord _without_ known root note
+## Example: Get name of chord _without_ known root note
 
 You can use the `.getNames()` method to return all possible names for a chord. The names will be ranked according to how likely that is to be the name (like, what someone would call the chord).
 
