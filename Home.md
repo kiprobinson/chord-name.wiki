@@ -1,8 +1,8 @@
 The main purpose of this library is to produce the name of a chord, given the notes in it.
 
-|| test || table ||
--------------------
-| row 1 | row 2   |
+| test  | table |
+|-------|-------|
+| row 1 | row 2 |
 
 # Overview
 
