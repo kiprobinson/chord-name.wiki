@@ -11,14 +11,14 @@ Beyond well-defined chords like majors/minors/sevenths, there can be surprising 
 I need to make a special mention of two-note chords. In the traditional definition of "chord", at least three notes are required to define a chord. But that completely ignores the ubiquitous power chord! Rather than throw an error, my algorithm will return the following names for two-note chords:
 
 
-| Intervals                | Name                | Example          |
-|--------------------------|---------------------|------------------|
-| Root + minor third       | <root>m(no5)        | C + E♭ = Cm(no5) |
-| Root + major third       | <root>(no5)         | C + E = C(no5)   |
-| Root + flat fifth        | <root>dim5          | C + G♭ = Cdim5   |
-| Root + fifth             | <root>5             | C + G = C5       |
-| Root + sharp fifth       | <root>aug5          | C + G♯ = Caug5   |
-| _All other combinations_ | <root>~<other-note> | C + A = C~A      |
+| Intervals                | Name                     | Example          |
+|--------------------------|--------------------------|------------------|
+| Root + minor third       | \<root\>m(no5)           | C + E♭ = Cm(no5) |
+| Root + major third       | \<root\>(no5)            | C + E = C(no5)   |
+| Root + flat fifth        | \<root\>dim5             | C + G♭ = Cdim5   |
+| Root + fifth             | \<root\>5                | C + G = C5       |
+| Root + sharp fifth       | \<root\>aug5             | C + G♯ = Caug5   |
+| _All other combinations_ | \<root\>\~\<other-note\> | C + A = C\~A     |
 
 I'm really not happy with that "All other combinations" row, but it's the best I could come up with. I'm [certainly open to feedback](https://github.com/kiprobinson/chord-name/issues) if you have a better idea!
 
@@ -27,7 +27,7 @@ I'm really not happy with that "All other combinations" row, but it's the best I
 The `.getName(rootNote)` method on a chord gives the name of a chord. Since the root note is provided, there is only one possible name.
 
 ```
-import {Chord, Note} from 'chord-name';
+const {Chord} = require('chord-name');
 
 const chord = new Chord('A C E G');
 
@@ -37,26 +37,25 @@ console.log(chord.getName('A'));
 OUTPUT:
 {
   "name": "Am7",
-  "notes": [
+  "intervals": [
     {
       "interval": "R",
-      "note": new Note("A")
+      "note": "A"
     },
     {
       "interval": "m3",
-      "note": new Note("C")
+      "note": "C"
     },
     {
       "interval": "5",
-      "note": new Note("E")
+      "note": "E"
     },
     {
       "interval": "7",
-      "note": new Note("G")
+      "note": "G"
     }
   ],
-  "score": 33,
-  "verbose": [ .... ]
+  "score": 33
 }
 ```
 
@@ -65,7 +64,7 @@ OUTPUT:
 You can use the `.getNames()` method to return all possible names for a chord. The names will be ranked according to how likely that is to be the name (like, what someone would call the chord).
 
 ```
-import {Chord, Note} from 'chord-name';
+const {Chord} = require('chord-name');
 
 const chord = new Chord('A C E G');
 
@@ -76,95 +75,91 @@ OUTPUT:
 [
   {
     "name": "Am7",
-    "notes": [
+    "intervals": [
       {
         "interval": "R",
-        "note": new Note("A")
+        "note": "A"
       },
       {
         "interval": "m3",
-        "note": new Note("C")
+        "note": "C"
       },
       {
         "interval": "5",
-        "note": new Note("E")
+        "note": "E"
       },
       {
         "interval": "7",
-        "note": new Note("G")
+        "note": "G"
       }
     ],
-    "score": 33,
-    "verbose": [ .... ]
+    "score": 33
   },
   {
     "name": "C6",
-    "notes": [
+    "intervals": [
       {
         "interval": "R",
-        "note": new Note("C")
+        "note": "C"
       },
       {
         "interval": "3",
-        "note": new Note("E")
+        "note": "E"
       },
       {
         "interval": "5",
-        "note": new Note("G")
+        "note": "G"
       },
       {
         "interval": "6",
-        "note": new Note("A")
+        "note": "A"
       }
     ],
-    "score": 31,
-    "verbose": [ .... ]
+    "score": 31
   },
   {
-    "name": "Em(#5)add11",
-    "notes": [
+    "name": "Em(♯5)add11",
+    "intervals": [
       {
         "interval": "R",
-        "note": new Note("E")
+        "note": "E"
       },
       {
         "interval": "m3",
-        "note": new Note("G")
+        "note": "G"
       },
       {
-        "interval": "#5",
-        "note": new Note("C")
+        "interval": "♯5",
+        "note": "C"
       },
       {
         "interval": "11",
-        "note": new Note("A")
+        "note": "A"
       }
     ],
-    "score": 18,
-    "verbose": [ .... ]
+    "score": 18
   },
   {
     "name": "G6/9sus4(no5)",
-    "notes": [
+    "intervals": [
       {
         "interval": "R",
-        "note": new Note("G")
+        "note": "G"
       },
       {
         "interval": "6",
-        "note": new Note("E")
+        "note": "E"
       },
       {
         "interval": "9",
-        "note": new Note("A")
+        "note": "A"
       },
       {
         "interval": "4",
-        "note": new Note("C")
+        "note": "C"
       }
     ],
-    "score": 2,
-    "verbose": [ .... ]
+    "score": 2
   }
 ]
 ```
