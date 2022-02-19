@@ -103,3 +103,68 @@ Allowed values:
   * 6/9 chord: `<span class="supsub"><span>6</span><span>9</span></span>`
   * 6/11 chord: `<span class="supsub"><span>6</span><span>11</span></span>`
   * 2/4 chord: `<span class="supsub"><span>2</span><span>4</span></span>`
+
+# `verbose`
+
+If true, `Chord.getName()` and `Chord.getNames()` will return detailed information as to _why_ it gave the name it did.
+
+Allowed values:
+
+* `false` (_default_): verbose information is not included in result.
+* `true`: verbose information is included in result.
+
+Example:
+
+```javascript
+new Chord('A C E G').getNames({verbose:true}):
+
+[{
+  "name": "Am7",
+  "score": 33,
+  "intervals": [ .... ],
+  "verbose": [
+    "+28 found minor third. this is a minor chord",
+    "+10 found fifth",
+    "-5  found dominant seventh"
+  ]
+},{
+  "name": "C6",
+  "score": 31,
+  "intervals": [ .... ],
+  "verbose": [
+    "+30 found major third. this is a major chord",
+    "+10 found fifth",
+    "-9  found sixth"
+  ]
+},{
+  "name": "Em(♯5)add11",
+  "score": 18,
+  "intervals": [ .... ],
+  "verbose": [
+    "+28 found minor third. this is a minor chord",
+    "-3  found sharp fifth.",
+    "-7  found eleventh (fourth)",
+    "+0  m(add11) chord - eleventh chord with missing seventh"
+  ]
+},{
+  "name": "G6/9sus4(no5)",
+  "score": 2,
+  "intervals": [ .... ],
+  "verbose": [
+    "+0  found no third. this is a suspended chord",
+    "-10 missing fifth",
+    "+5  found sixth - this is a 6sus chord",
+    "-3  found ninth - this is a 6/9sus chord",
+    "+10 found fourth. this is a sus4"
+  ]
+}]
+```
+
+# `returnPojo`
+
+Determines whether the result is a POJO (plain old javascript object), or a rich object. Practically, this means whether values in `intervals[i].note` are strings or instances of the Note class.
+
+Allowed values:
+
+* `true` (_default_): `intervals[i].note` in result is a simple string.
+* `false`: `intervals[i].note` in result is an instance of Note class.
